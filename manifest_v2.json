@@ -1,0 +1,66 @@
+{
+  "item": {
+    "id": "com.pal.mcbattlekern",
+    "restype": "quick_app",
+    "name": "mc大乱斗",
+    "description": "《MC大乱斗》是一款基于 KernSDK 原生渲染的手环动作乱斗游戏。游戏收录 42 位角色：23 只生物/怪物与 19 件武器、道具和方块，每个角色都拥有独立技能与战斗动作。\n1.9.2 版本将苦力怕、末影人、僵尸、骷髅、蜘蛛、烈焰人、史莱姆、恶魂、铁傀儡、猪灵、凋灵骷髅、史蒂夫、艾莉克斯、村民、掠夺者、女巫、卫道士、末影龙、凋零、雪傀儡等生物图标升级为 Minecraft 官方 Wiki 模型渲染图与官方贴图；图鉴、选角、标题栏使用官方头像/半身像，战斗与结算保留官方全身模型。\n\n三、主要特色\n- 42 位角色：23 只生物/怪物 + 19 件武器道具，7 页角色图鉴，支持收集进度。\n- 3×2 大卡片选角：1v1、车轮战、团体战三种规则，支持随机/清空。\n- 专属动作与特效：蓄力、格挡反击、爆炸、瞬移、连击、护盾、伤害数字与技能文字提示。",
+    "preview": [
+      "media/MC大乱斗_实机_01_标题页.png",
+      "media/MC大乱斗_实机_02_角色图鉴_生物.png",
+      "media/MC大乱斗_实机_03_角色图鉴_经典角色.png",
+      "media/MC大乱斗_实机_06_设置与音效.png",
+      "media/MC大乱斗_实机_05_战斗实况.png"
+    ],
+    "icon": "media/MC大乱斗_应用图标_117.png",
+    "cover": "media/MC大乱斗_1.9.2_宣传图_3x2.webp",
+    "author": [
+      {
+        "name": "play3",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.9.3",
+      "file_name": "downloads/mc.rpk",
+      "versionCode": 19
+    },
+    "xmb10nfc": {
+      "version": "1.9.3",
+      "file_name": "downloads/mc.rpk",
+      "versionCode": 19
+    },
+    "xmb10p": {
+      "version": "1.9.3",
+      "file_name": "downloads/mc.rpk",
+      "versionCode": 19
+    },
+    "xmb11": {
+      "version": "1.9.3",
+      "file_name": "downloads/mc.rpk",
+      "versionCode": 19
+    },
+    "xmb11nfc": {
+      "version": "1.9.3",
+      "file_name": "downloads/mc.rpk",
+      "versionCode": 19
+    },
+    "xmb9p": {
+      "version": "1.9.3",
+      "file_name": "downloads/mc.rpk",
+      "versionCode": 19
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    }
+  }
+}
